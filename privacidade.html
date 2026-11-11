@@ -7,7 +7,11 @@
 <meta name="description" content="Como a Sia One coleta, usa, armazena e protege os dados de leads e clientes processados na plataforma, em conformidade com a LGPD.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://siaone.ia.br/privacidade.html">
-<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/favicon-180.png">
 <!--
   Rascunho padrão para dar transparência mínima ao visitante enquanto o
   texto definitivo não passa por revisão jurídica (LGPD). Revisar com
@@ -15,36 +19,35 @@
 -->
 <style>
   :root{
-    --bg:#060608; --surface:#0f0f12; --border:rgba(255,255,255,.08);
-    --text:#FAFAFA; --muted:#a1a1aa; --emerald:#1BB47C;
+    --bg:#0A0A0B; --surface:#141415; --border:rgba(255,255,255,.08);
+    --text:#FAFAFA; --muted:#a1a1aa; --accent:#FACC15;
   }
   *{box-sizing:border-box}
   body{
     margin:0; background:var(--bg); color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
     line-height:1.7;
   }
   header{
     display:flex; align-items:center; justify-content:space-between;
     padding:20px 32px; border-bottom:1px solid var(--border);
   }
-  header a.brand{ color:var(--text); text-decoration:none; font-weight:800; font-size:18px; }
-  header a.brand span{ color:var(--emerald); }
-  header a.back{ color:var(--muted); text-decoration:none; font-size:14px; }
+  header a.brand{ color:var(--text); text-decoration:none; font-weight:800; font-size:18px; letter-spacing:-.035em; display:inline-flex; align-items:center; gap:8px; }
+    header a.back{ color:var(--muted); text-decoration:none; font-size:14px; }
   main{ max-width:720px; margin:0 auto; padding:56px 24px 96px; }
   h1{ font-size:clamp(1.8rem,4vw,2.4rem); margin:0 0 8px; }
   .updated{ color:var(--muted); font-size:13.5px; margin:0 0 40px; }
-  h2{ font-size:1.15rem; margin:40px 0 12px; color:var(--emerald); }
+  h2{ font-size:1.15rem; margin:40px 0 12px; color:var(--accent); }
   p, li{ color:#d4d4d8; font-size:15px; }
   ul{ padding-left:20px; }
-  a{ color:var(--emerald); }
+  a{ color:var(--accent); }
   footer{ text-align:center; padding:32px; color:var(--muted); font-size:13px; border-top:1px solid var(--border); }
 </style>
 </head>
 <body>
 
 <header>
-  <a class="brand" href="/">Sia <span>One</span></a>
+  <a class="brand" href="/"><img src="assets/brand/logo-symbol-reversed.svg" alt="" width="28" height="28"> Sia One</a>
   <a class="back" href="/">← Voltar ao site</a>
 </header>
 
